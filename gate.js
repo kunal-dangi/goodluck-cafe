@@ -124,11 +124,14 @@
     showState(stateForwarding);
     var params = getIncomingParams();
     var target;
-    if (params.has('table')) {
+    var gateTarget = (document.body && document.body.dataset && document.body.dataset.gateTarget) || '';
+    var qs = params.toString();
+    if (gateTarget === 'reserve') {
+      target = baseUrl + '/reserve.html' + (qs ? '?' + qs : '');
+    } else if (params.has('table')) {
       target = baseUrl + '/order.html?table=' + encodeURIComponent(params.get('table'));
     } else {
       // Carry any other query string to online.html
-      var qs = params.toString();
       target = baseUrl + '/online.html' + (qs ? '?' + qs : '');
     }
     location.replace(target);
