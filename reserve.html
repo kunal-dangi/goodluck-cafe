@@ -61,17 +61,17 @@
           <line x1="36" y1="175" x2="116" y2="175" stroke="#6b5f55" stroke-width="1"/>
           <line x1="36" y1="190" x2="116" y2="190" stroke="#6b5f55" stroke-width="1"/>
 
-          <!-- "back soon" Sign: securely anchored to the window shutter at y=160, perfectly centered at x=76 -->
+          <!-- "coming soon" Sign: anchored to window shutter pegs -->
           <g class="shop-sign">
             <!-- Brass hanging pegs on window slat -->
-            <circle cx="58" cy="160" r="1.5" fill="#a87f32"/>
-            <circle cx="94" cy="160" r="1.5" fill="#a87f32"/>
+            <circle cx="55" cy="160" r="1.5" fill="#a87f32"/>
+            <circle cx="97" cy="160" r="1.5" fill="#a87f32"/>
             <!-- Hanging threads anchored to window pegs -->
-            <line x1="58" y1="160" x2="58" y2="182" stroke="#6b5f55" stroke-width="1.2"/>
-            <line x1="94" y1="160" x2="94" y2="182" stroke="#6b5f55" stroke-width="1.2"/>
+            <line x1="55" y1="160" x2="55" y2="182" stroke="#6b5f55" stroke-width="1.2"/>
+            <line x1="97" y1="160" x2="97" y2="182" stroke="#6b5f55" stroke-width="1.2"/>
             <!-- Sign board -->
-            <rect x="49" y="182" width="54" height="22" rx="2" fill="#fffaf1" stroke="#a87f32" stroke-width="1.2"/>
-            <text x="76" y="197" text-anchor="middle" font-family="'Reddit Sans', sans-serif" font-size="8.5" fill="#1f1a17" font-weight="700" letter-spacing="0.03em">back soon</text>
+            <rect x="42" y="182" width="68" height="22" rx="2" fill="#fffaf1" stroke="#a87f32" stroke-width="1.2"/>
+            <text x="76" y="196.5" text-anchor="middle" font-family="'Reddit Sans', sans-serif" font-size="8" fill="#b3191e" font-weight="700" letter-spacing="0.02em">coming soon</text>
           </g>
 
           <!-- Storefront Door (Right): x=138 to x=220 with brass knob -->
@@ -101,51 +101,30 @@
       <!-- Content Area -->
       <div class="gate-content">
 
-        <!-- Checking state: skeleton bars -->
-        <div id="state-checking" class="gate-state">
-          <span class="skel-line skel-line--title" aria-hidden="true"></span>
-          <span class="skel-line skel-line--body1" aria-hidden="true"></span>
-          <span class="skel-line skel-line--body2" aria-hidden="true"></span>
-          <span class="skel-line skel-line--body3" aria-hidden="true"></span>
-          <p class="gate-status" aria-live="polite">Connecting to the ordering system&#x2026;</p>
-        </div>
+        <!-- Coming soon state -->
+        <div id="state-coming-soon" class="gate-state active">
+          <div class="gate-badge">Coming Soon</div>
+          <h1 class="gate-title">Table reservations are coming soon.</h1>
+          <p class="gate-lead">Online table booking will be ready here shortly. Walk-ins are welcome daily from 6:00 am to 11:30 pm at Parande Nagar, Dighi.</p>
 
-        <!-- Forwarding state -->
-        <div id="state-forwarding" class="gate-state">
-          <h1 class="gate-title">Opening table reservations</h1>
-          <p class="gate-lead">Redirecting you to table reservations&#x2026;</p>
-        </div>
-
-        <!-- Down state -->
-        <div id="state-down" class="gate-state active">
-          <div class="gate-badge">Temporarily Paused</div>
-          <h1 class="gate-title">Table reservations are paused for now.</h1>
-          <p class="gate-lead">Our ordering system has a technical problem. We're fixing it and it will be back soon. You can still reach us directly by email.</p>
-          
-          <!-- Editorial Cafe Contact Block -->
           <div class="gate-contact-card">
             <div class="gate-contact-header">
-              <span class="gate-contact-tag">Direct Contact</span>
-              <span class="gate-contact-label">Email the cafe</span>
+              <span class="gate-contact-tag">Open Daily</span>
+              <span class="gate-contact-label">6:00 am – 11:30 pm · Dighi, Pune</span>
             </div>
             <a href="mailto:Goodluckcafe.dighi@gmail.com" class="gate-contact-email">Goodluckcafe.dighi@gmail.com</a>
           </div>
 
-          <p id="gate-error" class="gate-error" aria-live="polite"></p>
-
-          <div class="gate-status-row">
-            <span class="status-pulse" aria-hidden="true"></span>
-            <span id="gate-status" class="gate-status" aria-live="polite">Checking again in 15 seconds</span>
-          </div>
-
           <div class="gate-actions">
-            <a href="mailto:Goodluckcafe.dighi@gmail.com" class="gate-btn gate-btn--primary">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              Email the cafe
-            </a>
-            <button type="button" id="check-again" class="gate-btn gate-btn--secondary">Check again</button>
+            <a href="./#menu" class="gate-btn gate-btn--primary">View our menu</a>
+            <a href="./#visit" class="gate-btn gate-btn--secondary">Visit the cafe</a>
           </div>
         </div>
+
+        <!-- Hidden placeholders kept for shared gate.js -->
+        <div id="state-checking" class="gate-state"></div>
+        <div id="state-forwarding" class="gate-state"></div>
+        <div id="state-down" class="gate-state"></div>
 
       </div>
 
@@ -154,6 +133,6 @@
   </div>
 </main>
 
-<script src="gate.js?v=5"></script>
+<script src="gate.js?v=6"></script>
 </body>
 </html>

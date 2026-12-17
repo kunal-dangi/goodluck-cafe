@@ -10,6 +10,7 @@
   var HEALTH_TIMEOUT = 4000;  // ms
 
   // DOM
+  var stateComingSoon = document.getElementById('state-coming-soon');
   var stateChecking   = document.getElementById('state-checking');
   var stateForwarding = document.getElementById('state-forwarding');
   var stateDown       = document.getElementById('state-down');
@@ -27,8 +28,8 @@
 
   // ---- State management ----
   function showState(el) {
-    [stateChecking, stateForwarding, stateDown].forEach(function (s) {
-      s.classList.toggle('active', s === el);
+    [stateComingSoon, stateChecking, stateForwarding, stateDown].forEach(function (s) {
+      if (s) s.classList.toggle('active', s === el);
     });
   }
 
@@ -211,5 +212,11 @@
   }
 
   // ---- Start ----
-  check();
+  var initParams = getIncomingParams();
+  var initTarget = (document.body && document.body.dataset && document.body.dataset.gateTarget) || '';
+  if (initTarget !== 'reserve' && initParams.has('table')) {
+    check();
+  } else {
+    showState(stateComingSoon || stateDown);
+  }
 })();
