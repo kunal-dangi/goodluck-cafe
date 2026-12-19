@@ -2,14 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Photo credits · Good Luck Cafe</title>
+  <link rel="canonical" href="https://thegoodluckcafe.com/credits.html">
   <meta name="robots" content="noindex">
   <link rel="icon" href="images/logo.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="style.css?v=18">
   <style>
     .credits { max-width: 760px; margin: 0 auto; padding: 64px 20px 96px; }
     .credits h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 12px; }
@@ -25,7 +27,13 @@
 <header class="top">
   <div class="wrap">
     <a href="./" class="logo" aria-label="Good Luck Cafe, home"><img src="images/logo.jpg" width="150" height="150" alt=""><span class="logo-text">Good Luck <span>Cafe</span></span></a>
-    <nav><a href="./#menu">Menu</a><a href="./#visit">Visit</a></nav>
+    <nav>
+      <a href="menu.html">Menu</a>
+      <a href="about.html" class="hide-sm">About</a>
+      <a href="contact.html" class="hide-sm">Contact</a>
+      <a href="order.html">Order online</a>
+      <a href="reserve.html">Reserve a table</a>
+    </nav>
   </div>
 </header>
 <main class="credits">
@@ -70,6 +78,43 @@
         <small>Changes: resized and converted to WebP for this website; this adapted version is shared under the same licence.</small></div></li>
   </ul>
 </main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <a href="./" class="logo" aria-label="Good Luck Cafe, home"><img src="images/logo.jpg" width="150" height="150" loading="lazy" alt=""><span class="logo-text">Good Luck <span>Cafe</span></span></a>
+      <p>Chai, bun maska and good company in Parande Nagar, Dighi.</p>
+    </div>
+    <div>
+      <h3>Hours &amp; Contact</h3>
+      <p>Every day<br>6:00 am – 11:30 pm</p>
+      <p><a href="tel:+917030018222">+91 70300 18222</a><br><a href="mailto:goodluckcafe.dighi@gmail.com">goodluckcafe.dighi@gmail.com</a><br><a href="https://www.instagram.com/goodluckcafe_dighi/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <div>
+      <h3>Cafe</h3>
+      <ul class="foot-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="order.html">Order online</a></li>
+        <li><a href="reserve.html">Reserve a table</a></li>
+        <li><a href="credits.html">Photo credits</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Policies</h3>
+      <ul class="foot-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        <li><a href="refund-policy.html">Refund &amp; Cancellation</a></li>
+        <li><a href="delivery-policy.html">Delivery Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 Good Luck Cafe</p>
+    <p>Online ordering and table reservations are coming soon.</p>
+  </div>
+</footer>
 <script>
   // Hover "chai" (mouse only) and the dot drops in again. Phones see it once.
   (function () {
